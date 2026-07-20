@@ -1,0 +1,106 @@
+[
+    {
+        "name": "fn_add_numbers",
+        "description": "Add two numbers together and return their sum.",
+        "parameters": {
+            "a": {
+                "type": "number"
+            },
+            "b": {
+                "type": "number"
+            }
+        },
+        "returns": {
+            "type": "number"
+        }
+    },
+    {
+        "name": "fn_greet",
+        "description": "Generate a greeting message for a person by name.",
+        "parameters": {
+            "name": {
+                "type": "string"
+            }
+        },
+        "returns": {
+            "type": "string"
+        }
+    },
+    {
+        "name": "fn_reverse_string",
+        "description": "Reverse a string and return the reversed result.",
+        "parameters": {
+            "s": {
+                "type": "string"
+            }
+        },
+        "returns": {
+            "type": "string"
+        }
+    },
+    {
+        "name": "fn_is_even",
+        "description": "Check if a given number is even. Returns true if even, false otherwise.",
+        "parameters": {
+            "number": {
+                "type": "number"
+            }
+        },
+        "returns": {
+            "type": "boolean"
+        }
+    },
+    {
+        "name": "fn_make_pizza",
+        "description": "Order a pizza specifying the size and whether you want extra cheese.",
+        "parameters": {
+            "size": {
+                "type": "string"
+            },
+            "extra_cheese": {
+                "type": "boolean"
+            }
+        },
+        "returns": {
+            "type": "string"
+        }
+    },
+    {
+        "name": "fn_multiply_three_numbers",
+        "description": "Multiply three distinct numbers together.",
+        "parameters": {
+            "x": {
+                "type": "number"
+            },
+            "y": {
+                "type": "number"
+            },
+            "z": {
+                "type": "number"
+            }
+        },
+        "returns": {
+            "type": "number"
+        }
+    },
+    {
+        "name": "fn_get_current_time",
+        "description": "Get the current time of the system.",
+        "parameters": {},
+        "returns": {
+            "type": "string"
+        }
+    },
+    {
+        "name": "fn_noci",
+        "description": "draws a walnut",
+        "parameters": {
+            "drawing": {
+                "type": "string"
+            }
+        },
+        "returns": {
+            "type": "string"
+        }
+    }
+]

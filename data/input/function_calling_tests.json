@@ -1,0 +1,23 @@
+[
+    {
+        "prompt": "What is the sum of 2 and 3?"
+    },
+    {
+        "prompt": "What is the sum of 265 and 345?"
+    },
+    {
+        "prompt": "Greet shrek"
+    },
+    {
+        "prompt": "Greet john"
+    },
+    {
+        "prompt": "Reverse the string 'hello'"
+    },
+    {
+        "prompt": "Emma Noci la piu noce delle noci"
+    },
+    {
+            "prompt": "draw a beautiful flower"
+    }
+]
